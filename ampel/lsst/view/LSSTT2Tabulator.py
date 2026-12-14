@@ -41,7 +41,9 @@ class LSSTT2Tabulator(AbsT2Tabulator):
 
     @field_validator("extra_columns")
     @classmethod
-    def check_dtypes(cls, v: Sequence[tuple[str, str]] | None) -> Sequence[tuple[str, str]] | None:
+    def check_dtypes(
+        cls, v: Sequence[tuple[str, str]] | None
+    ) -> Sequence[tuple[str, str]] | None:
         if v is None:
             return v
         for _, dtype_str in v:
@@ -107,9 +109,14 @@ class LSSTT2Tabulator(AbsT2Tabulator):
         )
 
         if self.extra_columns is not None:
-            extra_values = self.get_values(dps, [c[0] for c in self.extra_columns], self._tag_priority)
+            extra_values = self.get_values(
+                dps, [c[0] for c in self.extra_columns], self._tag_priority
+            )
             extra_table = Table(
-                {c[0]: v for c, v in zip(self.extra_columns, extra_values, strict=False)},
+                {
+                    c[0]: v
+                    for c, v in zip(self.extra_columns, extra_values, strict=False)
+                },
                 dtype=tuple([c[1] for c in extra_values]),
             )
             table = hstack([table, extra_table])
