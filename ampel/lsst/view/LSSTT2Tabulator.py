@@ -132,14 +132,17 @@ class LSSTT2Tabulator(AbsT2Tabulator):
         # select one datapoint per visit with highest tag priority
         selected_dps: dict[int, DataPoint] = {}
         for el in dps:
-            if (tag_priority.keys() & el["tag"]) and (
-                (key := el["body"]["midpointMjdTai"]) not in selected_dps
-                or min(tag_priority.get(t, sys.maxsize) for t in el["tag"])
-                < min(
+            if tag_priority.keys() & el["tag"]:
+                # Datapoints for one visit can differ by a ULP (sub-millisecond)
+                # floating-point noise. Round to millisecond bins so
+                # conversion to JD doesn't lead to duplicates.
+                key = round(el["body"]["midpointMjdTai"] * 86_400_000)
+                if key not in selected_dps or min(
+                    tag_priority.get(t, sys.maxsize) for t in el["tag"]
+                ) < min(
                     tag_priority.get(t, sys.maxsize) for t in selected_dps[key]["tag"]
-                )
-            ):
-                selected_dps[key] = el
+                ):
+                    selected_dps[key] = el
         return selected_dps.values()
 
     @staticmethod
