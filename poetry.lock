@@ -2476,42 +2476,46 @@ zstd = ["backports-zstd (>=1.0.0) ; python_version < \"3.14\""]
 
 [[package]]
 name = "valkey-glide-sync"
-version = "2.6.0"
+version = "2.7.0"
 description = "Valkey GLIDE Sync client. Supports Valkey and Redis OSS."
 optional = true
 python-versions = "*"
 groups = ["main"]
 markers = "extra == \"cache\""
 files = [
-    {file = "valkey_glide_sync-2.6.0-cp310-cp310-macosx_10_12_x86_64.whl", hash = "sha256:3fbb08313befd96880080005b3fed1aab4739052bc554eecdd0c3342cd8b7f09"},
-    {file = "valkey_glide_sync-2.6.0-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:79ef731c14c123cde15d42d787d20f241588425004610e640b02a31fc432b8af"},
-    {file = "valkey_glide_sync-2.6.0-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:41b6c11c8dd35b0bf4ddedf00abbc913671128a9268381b1ec343296b65c529f"},
-    {file = "valkey_glide_sync-2.6.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:16fbd461f9e71861cf4316c268b4bf56dd2c115d4a8f84f91faffdffa9a78e0e"},
-    {file = "valkey_glide_sync-2.6.0-cp311-cp311-macosx_10_12_x86_64.whl", hash = "sha256:41ccf2acb8a8a668ec4622e015a8c75e15317e06cbca72236f9764c5aa92c143"},
-    {file = "valkey_glide_sync-2.6.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:ab12e7a03f0ff2346d563b737ccccaac9d9e14811b61d4766feda14fc85871b4"},
-    {file = "valkey_glide_sync-2.6.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:3861752575dfbf98e6f5504e1d4c6a2614be564832da968c0f0ae736f0a631bb"},
-    {file = "valkey_glide_sync-2.6.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:854fcb8241364ce21943f250db43ccec6d1b25a0f04bf739044bfcc9e9bf366c"},
-    {file = "valkey_glide_sync-2.6.0-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:d410325abb90c68f976286eee0e80bde247ff8680449e11a98a80ae72bb8fb57"},
-    {file = "valkey_glide_sync-2.6.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:8dd4a81234157ab69bae622e7eaf2164d77032f06f7e75903722a03c2ec3adcb"},
-    {file = "valkey_glide_sync-2.6.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:bc657e5bf145f3d82a9f6e46f354271ed1f4d2652697db8942d1be6337018625"},
-    {file = "valkey_glide_sync-2.6.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:72a6378a8e8aaedc987a2da193f352948b148036745962346a6bff823a4d7654"},
-    {file = "valkey_glide_sync-2.6.0-cp313-cp313-macosx_10_13_x86_64.whl", hash = "sha256:7c588ded6a04a11b44bf497de2cf72a91607a0e91013d2eabc881d8dddfefdaa"},
-    {file = "valkey_glide_sync-2.6.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:5224840a329655ee5aba0354c0ab46b4c1a869165d66fd5f016316ac4c9541aa"},
-    {file = "valkey_glide_sync-2.6.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:c7ebc8c8ac0753f5b1837bf0372c0bb36a506dbcf70350774c6fba0c555f272c"},
-    {file = "valkey_glide_sync-2.6.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:61fee2cbb773317b9d2b552d0deb861de5dc8feae8a0d640128d7fbb4d365444"},
-    {file = "valkey_glide_sync-2.6.0-cp314-cp314-macosx_10_15_x86_64.whl", hash = "sha256:6ced10222d32b5f32908a47a9148e02b3900b061b48bcfbcc4fa36ba51179932"},
-    {file = "valkey_glide_sync-2.6.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:736d9a28af59d218dba04046d1ee9442d1dc79a96c51c6cadbac7425d5cb483c"},
-    {file = "valkey_glide_sync-2.6.0-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:300cac74b6f6f0b88fbdf58bbcedaa30b76d9ab8ad217208f13014f663e5396b"},
-    {file = "valkey_glide_sync-2.6.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:437df7514c6ba1bcd67f869c44f50f09d18928ea1f8546c642c62de83c8091c3"},
-    {file = "valkey_glide_sync-2.6.0-cp39-cp39-macosx_10_12_x86_64.whl", hash = "sha256:1b04d745fc8b806d485b061a0052e5e85c1ce8b7736c2c0e0e6f17af2c034416"},
-    {file = "valkey_glide_sync-2.6.0-cp39-cp39-macosx_11_0_arm64.whl", hash = "sha256:26fc32394cd3520731b0fe9822cad58c540a2e87e1d6c255f84a6887508907a9"},
-    {file = "valkey_glide_sync-2.6.0-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:36358fd0d1e341fc9d043e7b35e2b930a01f4e7d523c0a226f81e1523ab421f4"},
-    {file = "valkey_glide_sync-2.6.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:067f6d3145a5dd44182712fbfaf42c66a17df46a8228479c9f5c5a003392535a"},
-    {file = "valkey_glide_sync-2.6.0-pp311-pypy311_pp73-macosx_10_15_x86_64.whl", hash = "sha256:a55b2f8a1e80fed401f979f2aac9247848dcea0142da50a603d7c3b1d669fb51"},
-    {file = "valkey_glide_sync-2.6.0-pp311-pypy311_pp73-macosx_11_0_arm64.whl", hash = "sha256:185db73fdce0d99a1ac08bb11e47d50fb594b4537ce30e743b9da46556a2eb98"},
-    {file = "valkey_glide_sync-2.6.0-pp311-pypy311_pp73-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:bfd68167d2fa3f2a7d41388dde6087e850c0d7411427eba96cd07d5db48e9b47"},
-    {file = "valkey_glide_sync-2.6.0-pp311-pypy311_pp73-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:2fd39c572453f977a51727287b97e0511dac8e333dd8fa3e96381cc618be0ab2"},
-    {file = "valkey_glide_sync-2.6.0.tar.gz", hash = "sha256:393c4718cc3818a7859096422f96c3f91645cb10a0e3309111ed7133f607b0d2"},
+    {file = "valkey_glide_sync-2.7.0-cp310-cp310-macosx_10_12_x86_64.whl", hash = "sha256:0bc6f316ab51efdda6c10536e7e201a2aee715542050016c8dac4a07b0eace30"},
+    {file = "valkey_glide_sync-2.7.0-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:3cd7b9068913462703e45768b9ba68a7e1c01413a9fb0daa722739627e93274d"},
+    {file = "valkey_glide_sync-2.7.0-cp310-cp310-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:1f08254591d773fd23a860900387456ead1af279773a21c2e4dfa0a9358b9e09"},
+    {file = "valkey_glide_sync-2.7.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:1a7dd779b4c8ff724f10576b3a9e7b5216ad587bea3d4d2d1d08f8cc7bfc6bb3"},
+    {file = "valkey_glide_sync-2.7.0-cp311-cp311-macosx_10_12_x86_64.whl", hash = "sha256:c9e7f2ac801451346cec1204090e601735fd3edfe3ad3d3efbd6a13b9d0c5847"},
+    {file = "valkey_glide_sync-2.7.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:c220e8986c770648c5946f5d3402584fd43f9aa78a685620940c2fc3f11f9ffa"},
+    {file = "valkey_glide_sync-2.7.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:b3f087cbc2c9330dd04bb6cf8d713b30064d0d509af3229ecb75bdad578b0740"},
+    {file = "valkey_glide_sync-2.7.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:22fd212359a564b24cb62e18fd517996b4c995f7f230f7f352a30b30a9231dde"},
+    {file = "valkey_glide_sync-2.7.0-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:ea43cdd038885f837972317345eb4f1e3c8489c16b7bef651468acbc3effa2b7"},
+    {file = "valkey_glide_sync-2.7.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:76c95ceed49d9201d2dc547a00efb949e8101f71358cd663c6dc03641a959fdb"},
+    {file = "valkey_glide_sync-2.7.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:a1631748229c9729f137c2f6f60c250eba4f20675e55e5d5289d4796f32e03f6"},
+    {file = "valkey_glide_sync-2.7.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:6502aee161249ef1b71999eae4349e69171d78281951dae5e814c98a48af7e2f"},
+    {file = "valkey_glide_sync-2.7.0-cp313-cp313-macosx_10_13_x86_64.whl", hash = "sha256:c28882798331a2b6cd0b3ec34f8b053220d8d7e09a18824ce931e8a8b0451638"},
+    {file = "valkey_glide_sync-2.7.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:f2871bd427d6a7d43790fba54f8ff27ceed7a90671c95d5726740c902f285cee"},
+    {file = "valkey_glide_sync-2.7.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:b002a0cb9b72e7951f00812f4a86fc81f37e7c8aae11734f9f7031260e3806a1"},
+    {file = "valkey_glide_sync-2.7.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:1f93847dc4257f115ec0b62c1cbe11cab12c7fefb27d4c2acb7a431537b9d5b5"},
+    {file = "valkey_glide_sync-2.7.0-cp314-cp314-macosx_10_15_x86_64.whl", hash = "sha256:5c506c9490b301043112094ec05be80f271b3dcaf66f2bfd1070a91d2e7c37ad"},
+    {file = "valkey_glide_sync-2.7.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:bfd2ed9696560011e61190837cf092c327d8dad0a3805c0f91a252d338636765"},
+    {file = "valkey_glide_sync-2.7.0-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:74111064330de38df90930e0391d52979548aba7873247aeaa7720440bc711b3"},
+    {file = "valkey_glide_sync-2.7.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:5a843e52a9c97bfd4354b2b87fd87c0002d8608866f3d7128767a5fe228a6d33"},
+    {file = "valkey_glide_sync-2.7.0-cp315-cp315-macosx_10_15_x86_64.whl", hash = "sha256:5224ec60d81dfba155747c6213f6c0f122b2803e5451892167e608a76130f69b"},
+    {file = "valkey_glide_sync-2.7.0-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:9a0b3bfd388f40191cf583c65e0da1ffe962648d502336d3bdf9b32b4dc24056"},
+    {file = "valkey_glide_sync-2.7.0-cp315-cp315-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:395ae8f94e8fbcd995ff54775b0156630abbbb50adcdfdf70db83e017edf171a"},
+    {file = "valkey_glide_sync-2.7.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:5a85ae8c47a849229b38b4c354d41ddf2a431f37c09bad2cb84fe8cf8ffbde77"},
+    {file = "valkey_glide_sync-2.7.0-cp39-cp39-macosx_10_12_x86_64.whl", hash = "sha256:ce63f909262d67fc91833990b8697e555b9e7c9f1f5a1c083ef9409b42c9d6d6"},
+    {file = "valkey_glide_sync-2.7.0-cp39-cp39-macosx_11_0_arm64.whl", hash = "sha256:343a047c782432f64374040e29ca838a53b42b1e0c86f10fe0d5c35d5fcf2ff4"},
+    {file = "valkey_glide_sync-2.7.0-cp39-cp39-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:fec6e57a70e6c0c24749177ba6ca5961fc0abfcf4b8b8377eb7e5afa5772156b"},
+    {file = "valkey_glide_sync-2.7.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:2dc4a284892df7a3ae9a629dce9ff7c0b76a432c4595d4228b4685348cd65870"},
+    {file = "valkey_glide_sync-2.7.0-pp311-pypy311_pp73-macosx_10_15_x86_64.whl", hash = "sha256:89edefba2c77da71528a0ce6c5a02b5f62a07693cc1cbfce6bcbaae98bf0a678"},
+    {file = "valkey_glide_sync-2.7.0-pp311-pypy311_pp73-macosx_11_0_arm64.whl", hash = "sha256:36efdcba22a45e9e5b8d418b40d54b36ebd458088948fd109010b3daab95d0b4"},
+    {file = "valkey_glide_sync-2.7.0-pp311-pypy311_pp73-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:e2abedc898cd11ee8604c7927c62ac3927fc69e7a6089d5fdf6547bd7c07c2ae"},
+    {file = "valkey_glide_sync-2.7.0-pp311-pypy311_pp73-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:f600159b8ef0026b6ee43520f549547e502304b0f260539fb25301b1fe4315e7"},
+    {file = "valkey_glide_sync-2.7.0.tar.gz", hash = "sha256:09bbdc758fbef126f871283a5957c128a4d292a963c8de23fcd94176c011f5f9"},
 ]
 
 [package.dependencies]
