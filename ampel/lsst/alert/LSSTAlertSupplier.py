@@ -42,7 +42,7 @@ class LSSTAlertSupplier(BaseAlertSupplier):
     """
 
     # Override default
-    deserialize: None | Literal["avro", "json"] = "avro"
+    deserialize: Literal["avro", "json"] | None = "avro"
 
     # how far back in time to look for photometric points, in days
     max_history: float = float("inf")

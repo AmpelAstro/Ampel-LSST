@@ -23,13 +23,13 @@ class LSSTArchiveAlertLoader(AbsAlertLoader[dict]):
 
     condition: Annotated[str, Field(description="SQL condition for alert query")]
     order_by: Annotated[
-        None | str, Field(description="Order by clause for alert query")
+        str | None, Field(description="Order by clause for alert query")
     ] = None
-    limit: Annotated[None | int, Field(description="Limit for alert query")] = None
+    limit: Annotated[int | None, Field(description="Limit for alert query")] = None
 
     def __init__(self, **kwargs):
         super().__init__(**kwargs)
-        self._it: None | Iterator[dict] = None
+        self._it: Iterator[dict] | None = None
 
     def set_logger(self, logger: AmpelLogger) -> None:
         super().set_logger(logger)
@@ -38,7 +38,7 @@ class LSSTArchiveAlertLoader(AbsAlertLoader[dict]):
     def session(self) -> BaseUrlSession:
         return BaseUrlSession(base_url=self.archive_url)
 
-    def _build_query(self, condition: str, limit: None | int = None) -> dict[str, Any]:
+    def _build_query(self, condition: str, limit: int | None = None) -> dict[str, Any]:
         exclude = [
             "cutoutTemplate",
             "cutoutScience",
@@ -51,7 +51,7 @@ class LSSTArchiveAlertLoader(AbsAlertLoader[dict]):
             "limit": limit,
         }
 
-    def alerts(self, limit: None | int = None) -> Iterator[dict]:
+    def alerts(self, limit: int | None = None) -> Iterator[dict]:
         """
         Generate alerts until timeout is reached
         :returns: dict instance of the alert content

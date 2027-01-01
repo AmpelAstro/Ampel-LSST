@@ -35,7 +35,7 @@ class MockFilter(AbsAlertFilter):
         super().__init__(**kwargs)
         self._cycle = cycle(self.pattern)
 
-    def process(self, alert: AmpelAlertProtocol) -> None | bool | int:  # noqa: ARG002
+    def process(self, alert: AmpelAlertProtocol) -> bool | int | None:  # noqa: ARG002
         return next(self._cycle)
 
 

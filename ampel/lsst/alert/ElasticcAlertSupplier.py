@@ -26,7 +26,7 @@ class ElasticcAlertSupplier(BaseAlertSupplier):
     """
 
     # Override default
-    deserialize: None | Literal["avro", "json"]
+    deserialize: Literal["avro", "json"] | None
 
     def __next__(self) -> AmpelAlertProtocol:
         """

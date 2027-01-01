@@ -87,7 +87,7 @@ class DecentVroFilter(CatalogMatchUnit, AbsAlertFilter):
 
     # History
     min_ndet: int  # number of previous detections
-    max_ndet: None | int  # number of previous detections
+    max_ndet: int | None  # number of previous detections
     min_ndet_cadence: float | None = (
         None  # time over which to coalesce previous detections when counting [days]
     )
@@ -101,7 +101,7 @@ class DecentVroFilter(CatalogMatchUnit, AbsAlertFilter):
     max_tspan: float  # maximum duration of alert detection history [days]
 
     # Require observations in at least n filters
-    min_n_filters: None | int = None
+    min_n_filters: int | None = None
 
     # Rejects alert with multiple recent detections.
     # Can be caused by hitting the same field, so multiple photopoints in
@@ -276,7 +276,7 @@ class DecentVroFilter(CatalogMatchUnit, AbsAlertFilter):
         return False
 
     # Override
-    def process(self, alert: AmpelAlertProtocol) -> None | bool | int:
+    def process(self, alert: AmpelAlertProtocol) -> bool | int | None:
         """
         Mandatory implementation.
         To exclude the alert, return *None*

@@ -252,9 +252,9 @@ class ElasticcLcIterator:
     def __init__(
         self,
         lightcurve: Table,
-        cut_col: None | Sequence[str] = None,
-        decode_col: None | Sequence[str] = None,
-        change_col: None | Mapping[str, str] = None,
+        cut_col: Sequence[str] | None = None,
+        decode_col: Sequence[str] | None = None,
+        change_col: Mapping[str, str] | None = None,
     ):
         self.lightcurve = lightcurve
         self.lightcurve.sort("MJD")  # Prob already done, but critical for usage.

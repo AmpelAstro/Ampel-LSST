@@ -19,7 +19,7 @@ class ReallySimpleLSSTFilter(AbsAlertFilter):
 
     # History
     min_ndet: int  # number of previous detections
-    max_ndet: None | int  # number of previous detections
+    max_ndet: int | None  # number of previous detections
     min_tspan: float  # minimum duration of alert detection history [days]
     max_tspan: float  # maximum duration of alert detection history [days]
 
@@ -46,7 +46,7 @@ class ReallySimpleLSSTFilter(AbsAlertFilter):
         return True
 
     # Override
-    def process(self, alert: AmpelAlertProtocol) -> None | bool:
+    def process(self, alert: AmpelAlertProtocol) -> bool | None:
         """
         Mandatory implementation.
         To exclude the alert, return *None*
