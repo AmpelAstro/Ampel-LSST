@@ -59,7 +59,7 @@ class LSSTMongoMuxer(AbsT0Muxer):
     }
 
     #: Require minimum time-to-live for datapoints
-    min_ttl: None | float = None
+    min_ttl: float | None = None
 
     def __init__(self, **kwargs) -> None:
         super().__init__(**kwargs)
@@ -69,8 +69,8 @@ class LSSTMongoMuxer(AbsT0Muxer):
         self._projection_spec = unflatten_dict(self.projection)
 
     def process(
-        self, dps_al: list[DataPoint], stock_id: None | StockId = None
-    ) -> tuple[None | list[DataPoint], None | list[DataPoint]]:
+        self, dps_al: list[DataPoint], stock_id: StockId | None = None
+    ) -> tuple[list[DataPoint] | None, list[DataPoint] | None]:
         """
         :param dps_al: datapoints from alert
         :param stock_id: stock id from alert

@@ -43,7 +43,7 @@ def _parse_condition(condition: str | None) -> Any | None:
         key, op, raw_value = m.groups()
         raw_value = raw_value.strip()
 
-        value: None | bool | int | float | str
+        value: bool | int | float | str | None
 
         if raw_value.lower() == "null":
             value = None

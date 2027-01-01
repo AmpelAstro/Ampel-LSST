@@ -171,7 +171,7 @@ class SimpleLSSTFilter(CatalogMatchUnit, AbsAlertFilter):
         return False
 
     # Override
-    def process(self, alert: AmpelAlertProtocol) -> None | bool:
+    def process(self, alert: AmpelAlertProtocol) -> bool | None:
         """
         Mandatory implementation.
         To exclude the alert, return *None*

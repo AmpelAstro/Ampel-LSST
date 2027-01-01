@@ -51,7 +51,7 @@ class LSSTDataPointShaper(AbsT0Unit):
             Non detection limit don't have an identifier.
             """
 
-            selection: None | StringFilter = None
+            selection: StringFilter | None = None
 
             if "diaSourceId" in photo_dict:
                 tags.append("LSST_DP")

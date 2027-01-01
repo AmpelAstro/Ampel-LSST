@@ -22,9 +22,9 @@ class DirectiveTemplate(AmpelBaseModel):
     #: Channel tag for any documents created
     channel: ChannelId
     #: Alert filter. None disables filtering
-    filter: None | str | FilterModel
+    filter: str | FilterModel | None
     #: Augment alerts with external content before ingestion
-    muxer: None | str | UnitModel
+    muxer: str | UnitModel | None
     # Combine datapoints into states
     combiner: str | UnitModel
     #: T2 units to trigger when stock is updated. Dependencies of tied
@@ -38,7 +38,7 @@ class MultiChannelAlertConsumerTemplate(AbsConfigMorpher):
     #: Alert supplier unit
     supplier: str | UnitModel
     #: Optional override for alert loader
-    loader: None | str | UnitModel
+    loader: str | UnitModel | None
     #: Alert shaper
     shaper: str | UnitModel
     #: Document creation options
@@ -180,7 +180,7 @@ class MultiChannelAlertConsumerTemplate(AbsConfigMorpher):
     def _config_as_dict(arg: str | UnitModel) -> dict[str, Any]: ...
 
     @staticmethod
-    def _config_as_dict(arg: None | str | UnitModel) -> None | dict[str, Any]:
+    def _config_as_dict(arg: str | UnitModel | None) -> dict[str, Any] | None:
         if arg is None:
             return None
         return (arg if isinstance(arg, UnitModel) else UnitModel(unit=arg)).dict(

@@ -16,7 +16,7 @@ from .MultiChannelAlertConsumerTemplate import (
 
 
 class LSSTDirecitiveTemplate(DirectiveTemplate):
-    muxer: None | str | UnitModel = "LSSTMongoMuxer"
+    muxer: str | UnitModel | None = "LSSTMongoMuxer"
     combiner: str | UnitModel = "LSSTT1Combiner"
 
 

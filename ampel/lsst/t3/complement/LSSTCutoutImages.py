@@ -36,7 +36,7 @@ class LSSTCutoutImages(AbsBufferComplement):
         self.session = BaseUrlSession(base_url=self.archive_url)
 
     @retry_transient_errors()
-    def get_cutout(self, diaSourceId: int) -> None | dict[str, bytes]:
+    def get_cutout(self, diaSourceId: int) -> dict[str, bytes] | None:
         response = self.session.get(
             f"alert/{diaSourceId}/cutouts", verify=not self.insecure
         )

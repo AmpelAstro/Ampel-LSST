@@ -33,10 +33,10 @@ class FieldSelection(AmpelBaseModel):
     Field selection for LSST data points
     """
 
-    diaSource: None | StringFilter = None
-    diaForcedSource: None | StringFilter = None
-    diaObject: None | StringFilter = None
-    diaNondetectionLimit: None | StringFilter = None
+    diaSource: StringFilter | None = None
+    diaForcedSource: StringFilter | None = None
+    diaObject: StringFilter | None = None
+    diaNondetectionLimit: StringFilter | None = None
 
     @classmethod
     def default(cls) -> "FieldSelection":
